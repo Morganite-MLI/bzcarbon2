@@ -154,7 +154,7 @@ else
 util.add_effect("graphite-processing", { type = "unlock-recipe", recipe = "graphite" })
 end
 
-if mods["5dim_resources"] then
+if mods["5dim_resources"] or mods["dimensional-engineering-resources"]then
 data:extend({
   {
     type = "recipe",

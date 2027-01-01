@@ -104,6 +104,16 @@ me.furnaces =  {
   "5d-electric-furnace-09",
   "5d-electric-furnace-10",
   "5d-industrial-furnace",
+  "dimensional-engineering-electric-furnace-02",
+  "dimensional-engineering-electric-furnace-03",
+  "dimensional-engineering-electric-furnace-04",
+  "dimensional-engineering-electric-furnace-05",
+  "dimensional-engineering-electric-furnace-06",
+  "dimensional-engineering-electric-furnace-07",
+  "dimensional-engineering-electric-furnace-08",
+  "dimensional-engineering-electric-furnace-09",
+  "dimensional-engineering-electric-furnace-10",
+  "dimensional-engineering-industrial-furnace",
 }
 
 -- Space Age foundry conflicts with bzfoundry burner foundry
